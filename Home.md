@@ -1,1 +1,1 @@
-Welcome to the ui wiki!
+[Release process](https://github.com/FortressFinance/ui/wiki/Release-Process)
