@@ -11,6 +11,8 @@ Production releases are bound to tags. As such, `main` should be treated as a st
 
 1. Checkout `main`, pull latest
 2. On a new branch, bump the version number in `package.json`
+3. PR release branch into `main`
+4. Once merged, create and push a tag for the new release: `git tag vX.X.X && git push origin vX.X.X`
 
 ### Versioning guidelines
 
